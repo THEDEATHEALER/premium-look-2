@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.premiumlook.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["ScreenMixin", "PressableWidgetMixin", "ListMixin", "SplashMixin", "PackScreenMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

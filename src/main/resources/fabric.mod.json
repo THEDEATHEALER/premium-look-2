@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "premiumlook",
+  "version": "1.0.0",
+  "name": "Premium Look",
+  "environment": "client",
+  "mixins": ["premiumlook.mixins.json"],
+  "depends": { "minecraft": "1.21.11", "fabricloader": ">=0.18.0", "java": ">=21" }
+}
